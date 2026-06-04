@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html, body, #root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media print {
+  aside, header, .print\:hidden { display: none !important; }
+  main { padding: 0 !important; }
+}
